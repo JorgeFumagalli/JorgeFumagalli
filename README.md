@@ -73,8 +73,8 @@ I work with **data-driven decision making** and **machine learning applied to re
 **End-to-end machine learning pipeline for detecting fraudulent payment transactions, inspired by real-world fintech scenarios.**
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI/CD](https://github.com/JorgeFumagalli/payment-fraud-detection/workflows/CI%2FCD%20Pipeline/badge.svg)](https://github.com/JorgeFumagalli/payment-fraud-detection/actions)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/JorgeFumagalli/payment-fraud-detection/blob/main/LICENSE)
+[![CI/CD](https://github.com/JorgeFumagalli/payment-fraud-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/JorgeFumagalli/payment-fraud-detection/actions)
 
 #### 💡 Highlights
 
