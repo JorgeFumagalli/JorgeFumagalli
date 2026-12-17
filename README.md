@@ -48,6 +48,19 @@ Operational analytics built around a real logistics problem, with a **fully synt
 - Built documented business rules, SQL analyses and a **three-page Power BI dashboard**.
 - Private operational records are not distributed; demonstration data and dashboard screenshots are synthetic.
 
+### Health Insurance Membership Turnover — Multilevel Analysis *(GitHub publication in preparation)*
+
+**Python · pandas · ANS/SIB public administrative data · statistical modeling · data quality**
+
+An exploratory research project titled **"Determinantes da Rotatividade de Beneficiários de Planos de Saúde no Brasil: Uma Análise Multinível"**, currently developed as a **pilot study in Espírito Santo (Brazil)**.
+
+- Reconstructed and audited monthly administrative panels linking **health plan operators, municipalities and reporting periods**.
+- Distinguished **potential exits (reason codes 41/42/43)** from **portability (48)** and **automatic portfolio transfers (73)**, preventing administrative movements from being mislabeled as member churn.
+- Investigated heterogeneity across operators and municipalities using **exploratory crossed-effects binomial/multilevel models**, including contract-composition analyses.
+- Documented reconciliation checks, data limitations and the distinction between **administrative membership events** and verified individual customer churn.
+
+*This is a retrospective exploratory study, not validated individual churn prediction or a causal estimate. Code, methodology and disclosure-safe research outputs are being prepared for a separate repository. A repository link will be added once the publication is verified.*
+
 ---
 
 ## Technical toolkit
